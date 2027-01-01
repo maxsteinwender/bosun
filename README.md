@@ -18,7 +18,7 @@ Every ticket is a Markdown file. Bosun reads those files, draws the board and wr
 
 **Problems on first launch?** Go to System Settings › Privacy & Security, scroll down and click "Open Anyway". You only need to do this once.
 
-**Updates** install right in the app. On the second launch, Bosun asks whether it may look for them on its own. After an update, macOS may ask again whether Bosun can access your folders.
+**Updates** install right in the app.
 
 No repo with tickets yet? Choose "Try the sample board" in the welcome window.
 
@@ -113,7 +113,9 @@ This builds a release version and puts it into `~/Applications`. To work on the 
 | `Store` | The state of the board and the project list |
 | `Views` | SwiftUI, each view with previews |
 
-The app is written in Swift 6 and SwiftUI. It has two dependencies: [Yams](https://github.com/jpsim/Yams) for reading YAML and [Sparkle](https://sparkle-project.org) for updates.
+## Built With
+
+[Swift](https://www.swift.org) · [SwiftUI](https://developer.apple.com/swiftui/) · [Yams](https://github.com/jpsim/Yams) · [Sparkle](https://sparkle-project.org)
 
 ## About
 
@@ -121,4 +123,6 @@ Designed and built by [Max Steinwender](https://maxsteinwender.com), AI product 
 
 Found a bug or missing something? [Open an issue](https://github.com/maxsteinwender/bosun/issues). Want to help? Read [CONTRIBUTING](CONTRIBUTING.md) first.
 
-[MIT License](LICENSE). GitHub and GitLab are trademarks of their owners. Bosun is not affiliated with GitHub, GitLab or Anthropic.
+## License
+
+Bosun is open source under the [MIT License](LICENSE).

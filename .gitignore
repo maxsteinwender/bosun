@@ -1,0 +1,16 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+build.noindex/
+*.xcscmblueprint
+# SwiftPM
+.build/
+.swiftpm/
+# macOS
+.DS_Store
+
+# Own signing team (see Bosun/Config/Signing.xcconfig)
+Bosun/Config/Local.xcconfig
+

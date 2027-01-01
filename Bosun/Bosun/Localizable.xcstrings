@@ -1,0 +1,5002 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    " and %lld more" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " und %lld weitere"
+          }
+        }
+      }
+    },
+    "%@  %@" : {
+      "shouldTranslate" : false
+    },
+    "%@ %lld" : {
+      "shouldTranslate" : false
+    },
+    "%@ (%@)" : {
+      "shouldTranslate" : false
+    },
+    "%@ (unknown)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (unbekannt)"
+          }
+        }
+      }
+    },
+    "%@ Local changes are in the way." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Lokale Änderungen stehen im Weg."
+          }
+        }
+      }
+    },
+    "%@ Right-click or use the board to update." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Aktualisieren per Rechtsklick oder im Board."
+          }
+        }
+      }
+    },
+    "%@ The update did not work." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Aktualisieren ging nicht."
+          }
+        }
+      }
+    },
+    "%@ There are new commits here too." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Hier gibt es auch neue Commits."
+          }
+        }
+      }
+    },
+    "%@ Using the standard columns." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Es gilt das Standard-Schema."
+          }
+        }
+      }
+    },
+    "%@ already exists. Bosun reloaded, please create the ticket again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gibt es schon. Bosun hat neu geladen, bitte noch einmal anlegen."
+          }
+        }
+      }
+    },
+    "%@ are changed here and not committed yet. Commit them first, then try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ sind hier geändert und noch nicht committet. Erst committen, dann erneut versuchen."
+          }
+        }
+      }
+    },
+    "%@ are waiting for this ticket." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ warten auf dieses Ticket."
+          }
+        }
+      }
+    },
+    "%@ created but not committed (%@). Please commit it yourself." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ angelegt, aber nicht committet (%@). Bitte selbst committen."
+          }
+        }
+      }
+    },
+    "%@ created · %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ angelegt · %2$@"
+          }
+        }
+      }
+    },
+    "%@ created · committed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ angelegt · committet"
+          }
+        }
+      }
+    },
+    "%@ does not exist in this backlog" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gibt es in diesem Backlog nicht"
+          }
+        }
+      }
+    },
+    "%@ exists %lld times: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gibt es %lld-mal: %@"
+          }
+        }
+      }
+    },
+    "%@ exists twice: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gibt es zweimal: %@"
+          }
+        }
+      }
+    },
+    "%@ has changed in the meantime. Bosun reloaded, please try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wurde inzwischen geändert. Bosun hat neu geladen, bitte noch mal."
+          }
+        }
+      }
+    },
+    "%@ has changed in the meantime. Nothing was undone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wurde inzwischen geändert. Nichts rückgängig gemacht."
+          }
+        }
+      }
+    },
+    "%@ has no backlog yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ hat noch kein Backlog"
+          }
+        }
+      }
+    },
+    "%@ is changed here and not committed yet. Commit it first, then try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist hier geändert und noch nicht committet. Erst committen, dann erneut versuchen."
+          }
+        }
+      }
+    },
+    "%@ is done. This ticket can start." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist erledigt. Dieses Ticket kann starten."
+          }
+        }
+      }
+    },
+    "%@ is not UTF-8 encoded. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist nicht UTF-8-kodiert. Nichts geändert."
+          }
+        }
+      }
+    },
+    "%@ is ready for review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ist bereit zum Review"
+          }
+        }
+      }
+    },
+    "%@ is waiting for this ticket." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ wartet auf dieses Ticket."
+          }
+        }
+      }
+    },
+    "%@ no longer exists. Nothing was undone." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ gibt es nicht mehr. Nichts rückgängig gemacht."
+          }
+        }
+      }
+    },
+    "%@ no longer has readable frontmatter. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ hat kein lesbares Frontmatter mehr. Nichts geändert."
+          }
+        }
+      }
+    },
+    "%@ not changed: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ nicht geändert: %@"
+          }
+        }
+      }
+    },
+    "%@ not reachable (%@). %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ nicht erreichbar (%@). %@"
+          }
+        }
+      }
+    },
+    "%@ on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ auf %@"
+          }
+        }
+      }
+    },
+    "%@ on %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ auf %@."
+          }
+        }
+      }
+    },
+    "%@ opened in Claude. Confirm the folder and send." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ in Claude geöffnet: Ordner bestätigen und senden"
+          }
+        }
+      }
+    },
+    "%@ restored to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ zurückgelegt nach %@"
+          }
+        }
+      }
+    },
+    "%@ with %lld tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, darin %lld Tickets"
+          }
+        }
+      }
+    },
+    "%@ with 1 ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, darin 1 Ticket"
+          }
+        }
+      }
+    },
+    "%@ · %@" : {
+      "shouldTranslate" : false
+    },
+    "%@ · Double-click to rename" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · Doppelklick zum Umbenennen"
+          }
+        }
+      }
+    },
+    "%@ · MIT License" : {
+      "shouldTranslate" : false
+    },
+    "%@ · Review %lld · Blocked %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · Review %lld · Blockiert %lld"
+          }
+        }
+      }
+    },
+    "%@ · changed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · geändert"
+          }
+        }
+      }
+    },
+    "%@ · committed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · committet"
+          }
+        }
+      }
+    },
+    "%@ · file changed but not committed (%@). Please commit it yourself." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · Datei geändert, aber nicht committet (%@). Bitte selbst committen."
+          }
+        }
+      }
+    },
+    "%@ → %@ is not allowed in this backlog" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ → %@ ist in diesem Backlog nicht vorgesehen"
+          }
+        }
+      }
+    },
+    "%@ → Trash" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ → Papierkorb"
+          }
+        }
+      }
+    },
+    "%@, %@ tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %@ Tickets"
+          }
+        }
+      }
+    },
+    "%@: %@ %@ → %@ (Bosun, undo)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@ %@ → %@ (Bosun, rückgängig)"
+          }
+        }
+      }
+    },
+    "%@: frontmatter repaired" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: Frontmatter repariert"
+          }
+        }
+      }
+    },
+    "%@: move undone (Bosun, undo)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: Verschieben rückgängig (Bosun, rückgängig)"
+          }
+        }
+      }
+    },
+    "%@: moved to trash (Bosun)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: in den Papierkorb (Bosun)"
+          }
+        }
+      }
+    },
+    "%@: new in %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: neu in %@"
+          }
+        }
+      }
+    },
+    "%@: new ticket (Bosun)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: neues Ticket (Bosun)"
+          }
+        }
+      }
+    },
+    "%@: put %@ in quotes (Bosun)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: %@ in Anführungszeichen (Bosun)"
+          }
+        }
+      }
+    },
+    "%@: restored from trash (Bosun)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: aus dem Papierkorb zurückgelegt (Bosun)"
+          }
+        }
+      }
+    },
+    "%lld %@" : {
+      "shouldTranslate" : false
+    },
+    "%lld changed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld geänderte"
+          }
+        }
+      }
+    },
+    "%lld changed tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld geänderte Tickets"
+          }
+        }
+      }
+    },
+    "%lld changes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Wechsel"
+          }
+        }
+      }
+    },
+    "%lld columns hidden" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Spalten ausgeblendet"
+          }
+        }
+      }
+    },
+    "%lld files not readable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Dateien nicht lesbar"
+          }
+        }
+      }
+    },
+    "%lld filters active" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Filter aktiv"
+          }
+        }
+      }
+    },
+    "%lld new" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld neue"
+          }
+        }
+      }
+    },
+    "%lld new commits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld neue Commits"
+          }
+        }
+      }
+    },
+    "%lld new tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld neue Tickets"
+          }
+        }
+      }
+    },
+    "%lld of %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld von %lld"
+          }
+        }
+      }
+    },
+    "%lld tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Tickets"
+          }
+        }
+      }
+    },
+    "%lld tickets are ready for review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Tickets bereit zum Review"
+          }
+        }
+      }
+    },
+    "%lld tickets changed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Tickets geändert"
+          }
+        }
+      }
+    },
+    "%lld tickets pulled %@: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Tickets %@ geholt: %@"
+          }
+        }
+      }
+    },
+    "%lld tickets updated %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Tickets %@ aktualisiert"
+          }
+        }
+      }
+    },
+    "%lld waiting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld warten"
+          }
+        }
+      }
+    },
+    "(file)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(Datei)"
+          }
+        }
+      }
+    },
+    "**Plan first:** Claude writes a plan into the ticket first and builds after your approval." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Plan zuerst:** Claude schreibt erst einen Plan ins Ticket, gebaut wird nach deiner Freigabe."
+          }
+        }
+      }
+    },
+    "1 change" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Wechsel"
+          }
+        }
+      }
+    },
+    "1 changed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 geändertes"
+          }
+        }
+      }
+    },
+    "1 changed ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 geändertes Ticket"
+          }
+        }
+      }
+    },
+    "1 column hidden" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Spalte ausgeblendet"
+          }
+        }
+      }
+    },
+    "1 file not readable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Datei nicht lesbar"
+          }
+        }
+      }
+    },
+    "1 new" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 neues"
+          }
+        }
+      }
+    },
+    "1 new commit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 neuer Commit"
+          }
+        }
+      }
+    },
+    "1 new ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 neues Ticket"
+          }
+        }
+      }
+    },
+    "1 ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Ticket"
+          }
+        }
+      }
+    },
+    "1 ticket pulled %@: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Ticket %@ geholt: %@"
+          }
+        }
+      }
+    },
+    "1 ticket updated %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Ticket %@ aktualisiert"
+          }
+        }
+      }
+    },
+    "1 waiting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 wartet"
+          }
+        }
+      }
+    },
+    "1. Build an index from product names and categories\n2. Show up to five suggestions below the field\n3. Test with slow connections" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1. Index aus Produktnamen und Kategorien bauen\n2. Bis zu fünf Vorschläge unter dem Feld zeigen\n3. Mit langsamer Verbindung testen"
+          }
+        }
+      }
+    },
+    "30 days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 Tage"
+          }
+        }
+      }
+    },
+    "7 days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 Tage"
+          }
+        }
+      }
+    },
+    "A Kanban board for the tickets in your repos." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Kanban-Board für die Tickets in deinen Repos."
+          }
+        }
+      }
+    },
+    "A single repo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einzelnes Repo"
+          }
+        }
+      }
+    },
+    "A status appears twice in `columns`." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Status kommt in `columns` doppelt vor."
+          }
+        }
+      }
+    },
+    "A ticket is a file" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Ticket ist eine Datei"
+          }
+        }
+      }
+    },
+    "AI product builder and designer from Graz, Austria." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Product Builder und Designer aus Graz."
+          }
+        }
+      }
+    },
+    "About Bosun" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über Bosun"
+          }
+        }
+      }
+    },
+    "Acceptance Criteria" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Akzeptanzkriterien"
+          }
+        }
+      }
+    },
+    "Acceptance criteria" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Akzeptanzkriterien"
+          }
+        }
+      }
+    },
+    "Acknowledgements" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Danksagungen"
+          }
+        }
+      }
+    },
+    "Activity" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktivität"
+          }
+        }
+      }
+    },
+    "Add Folder…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner hinzufügen …"
+          }
+        }
+      }
+    },
+    "Add Project" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekt hinzufügen"
+          }
+        }
+      }
+    },
+    "Add Project…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekt hinzufügen …"
+          }
+        }
+      }
+    },
+    "Add a backlog folder or repo (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog-Ordner oder Repo hinzufügen (%@)"
+          }
+        }
+      }
+    },
+    "Addresses with a plus sign are accepted" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adressen mit Pluszeichen werden angenommen"
+          }
+        }
+      }
+    },
+    "Addresses with a plus sign are rejected." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adressen mit Pluszeichen werden abgelehnt."
+          }
+        }
+      }
+    },
+    "Alert when a status is changed from outside" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinweis, wenn sich ein Status von außen ändert"
+          }
+        }
+      }
+    },
+    "Alerts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinweise"
+          }
+        }
+      }
+    },
+    "Alerts and notifications" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinweise und Mitteilungen"
+          }
+        }
+      }
+    },
+    "All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle"
+          }
+        }
+      }
+    },
+    "All Projects" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Projekte"
+          }
+        }
+      }
+    },
+    "All files already exist. Bosun changed nothing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Dateien gibt es schon. Bosun hat nichts verändert."
+          }
+        }
+      }
+    },
+    "All links in the footer work" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Links im Footer funktionieren"
+          }
+        }
+      }
+    },
+    "All shortcuts are in the menus as well. Those under “Menu Bar Icon” work in the menu of the Bosun icon at the top right." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Kürzel stehen auch in den Menüs. Die Kürzel unter „Symbol in der Menüleiste“ gelten im Menü des Bosun-Symbols oben rechts."
+          }
+        }
+      }
+    },
+    "All status changes from Git" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Statuswechsel aus Git"
+          }
+        }
+      }
+    },
+    "All tickets on deck." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Tickets an Deck."
+          }
+        }
+      }
+    },
+    "An idea for later. Parked tickets stay out of the way." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Idee für später. Geparkte Tickets stehen nicht im Weg."
+          }
+        }
+      }
+    },
+    "Apply" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Übernehmen"
+          }
+        }
+      }
+    },
+    "Apply name (Return)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Namen übernehmen (Enter)"
+          }
+        }
+      }
+    },
+    "At least one target" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mindestens ein Target"
+          }
+        }
+      }
+    },
+    "Automatic pulling is turned off in the settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisches Holen ist in den Einstellungen aus."
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück"
+          }
+        }
+      }
+    },
+    "Back (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück (%@)"
+          }
+        }
+      }
+    },
+    "Backlog Format" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog-Format"
+          }
+        }
+      }
+    },
+    "Backlog created but not committed (%@). Please commit it yourself." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog angelegt, aber nicht committet (%@). Bitte committe es selbst."
+          }
+        }
+      }
+    },
+    "Backlog set up (Bosun, prefix %@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog eingerichtet (Bosun, Präfix %@)"
+          }
+        }
+      }
+    },
+    "Blocked" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blockiert"
+          }
+        }
+      }
+    },
+    "Blocking" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blockiert"
+          }
+        }
+      }
+    },
+    "Boards work without it, but Bosun cannot commit, push or show the history." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boards gehen auch ohne, aber Bosun kann nicht committen, nicht pushen und keinen Verlauf zeigen."
+          }
+        }
+      }
+    },
+    "Bosun" : {
+      "shouldTranslate" : false
+    },
+    "Bosun Help" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun-Hilfe"
+          }
+        }
+      }
+    },
+    "Bosun commits status changes and new tickets right away and pushes them in the background. If commits that are not from Bosun are waiting too, nothing goes out until you push, e.g. with a right-click on the project. The arrow icon in the sidebar shows the state." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun committet Statuswechsel und neue Tickets sofort und pusht sie im Hintergrund. Warten auch Commits, die nicht von Bosun sind, geht nichts raus, bis du pushst, z. B. per Rechtsklick auf das Projekt. Das Pfeil-Symbol in der Seitenleiste zeigt den Stand."
+          }
+        }
+      }
+    },
+    "Bosun creates the template: a `backlog` folder with columns and rules, plus the commands for Claude Code. The board then appears here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun legt die Vorlage an: einen `backlog`-Ordner mit Spalten und Regeln, dazu die Befehle für Claude Code. Danach erscheint hier das Board."
+          }
+        }
+      }
+    },
+    "Bosun does not merge them itself because other commits are waiting here too. Please run `git pull` in the terminal." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun führt sie nicht selbst zusammen, weil hier auch andere Commits warten. Bitte im Terminal `git pull` ausführen."
+          }
+        }
+      }
+    },
+    "Bosun finds every repo with a backlog in it, now and later." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun findet darin jedes Repo mit Backlog, jetzt und später."
+          }
+        }
+      }
+    },
+    "Bosun finds every repo with a backlog inside and shows it in the sidebar." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun findet darin jedes Repo mit einem Backlog und zeigt es in der Seitenleiste."
+          }
+        }
+      }
+    },
+    "Bosun looks %lld levels deep: project folder › repo › `docs` › `backlog`. If a repo is deeper, add the folder above it as a project folder of its own." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun schaut %lld Ebenen tief: Projektordner › Repo › `docs` › `backlog`. Liegt ein Repo tiefer, füge den Ordner darüber als eigenen Projektordner hinzu."
+          }
+        }
+      }
+    },
+    "Bosun merges them as soon as the changes here are committed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun führt sie zusammen, sobald die Änderungen hier committet sind."
+          }
+        }
+      }
+    },
+    "Bosun on GitHub" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun auf GitHub"
+          }
+        }
+      }
+    },
+    "Bosun only looks at when Claude’s session logs were last written to and installs nothing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun schaut nur, wann Claudes Session-Protokolle zuletzt geschrieben wurden, und installiert nichts."
+          }
+        }
+      }
+    },
+    "Bosun pulls tickets on its own" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tickets holt Bosun selbst"
+          }
+        }
+      }
+    },
+    "Bosun uses open-source software. Thank you to everyone who builds and maintains it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun nutzt Open-Source-Software. Danke an alle, die sie bauen und pflegen."
+          }
+        }
+      }
+    },
+    "Bosun uses the Git sign-in of this Mac. It has no sign-in of its own." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun nutzt die Git-Anmeldung dieses Macs. Eine eigene Anmeldung gibt es nicht."
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Cancel (Esc)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen (Esc)"
+          }
+        }
+      }
+    },
+    "Cannot update right now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren geht gerade nicht"
+          }
+        }
+      }
+    },
+    "Change severity" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Severity ändern"
+          }
+        }
+      }
+    },
+    "Changed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geändert"
+          }
+        }
+      }
+    },
+    "Changed in Bosun" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Bosun geändert"
+          }
+        }
+      }
+    },
+    "Change…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändern …"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Updates suchen …"
+          }
+        }
+      }
+    },
+    "Check for updates automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch nach Updates suchen"
+          }
+        }
+      }
+    },
+    "Checkout: show shipping costs before the last step" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Checkout: Versandkosten vor dem letzten Schritt zeigen"
+          }
+        }
+      }
+    },
+    "Choose a payment provider" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zahlungsanbieter auswählen"
+          }
+        }
+      }
+    },
+    "Choose a projects folder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektordner wählen"
+          }
+        }
+      }
+    },
+    "Choose the `backlog` folder of a repo or the repo itself. Bosun shows the tickets as a board and updates as soon as a file changes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle den `backlog`-Ordner eines Repos oder das Repo selbst. Bosun zeigt die Tickets als Board und aktualisiert sich, sobald sich eine Datei ändert."
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wählen …"
+          }
+        }
+      }
+    },
+    "Claude Desktop could not be opened. The prompt is on the clipboard, paste it into Claude (⌘V)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claude Desktop ließ sich nicht öffnen. Der Prompt ist in der Zwischenablage: in Claude einfügen (⌘V)."
+          }
+        }
+      }
+    },
+    "Claude is working in this project" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claude arbeitet in diesem Projekt"
+          }
+        }
+      }
+    },
+    "Claude is working on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claude arbeitet an %@"
+          }
+        }
+      }
+    },
+    "Claude is working on this ticket right now" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claude arbeitet gerade an diesem Ticket"
+          }
+        }
+      }
+    },
+    "Claude is working…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claude arbeitet …"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leeren"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        }
+      }
+    },
+    "Close a dialog, clear the search" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dialog schließen, Suche leeren"
+          }
+        }
+      }
+    },
+    "Close sidebar (Esc)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste schließen (Esc)"
+          }
+        }
+      }
+    },
+    "Code is coming along too, so Bosun does not pull on its own." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es kommt auch Code mit, deshalb holt Bosun nicht von selbst."
+          }
+        }
+      }
+    },
+    "Code only on request" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code nur per Knopf"
+          }
+        }
+      }
+    },
+    "Collapse" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einklappen"
+          }
+        }
+      }
+    },
+    "Collapse %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ einklappen"
+          }
+        }
+      }
+    },
+    "Color" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farbe"
+          }
+        }
+      }
+    },
+    "Colors are written directly into 40 components. A dark mode is impossible that way." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farben stehen direkt in 40 Komponenten. So ist kein Dark Mode möglich."
+          }
+        }
+      }
+    },
+    "Columns" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spalten"
+          }
+        }
+      }
+    },
+    "Committed by Claude" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Claude committet"
+          }
+        }
+      }
+    },
+    "Committed by hand" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Von Hand committet"
+          }
+        }
+      }
+    },
+    "Compress product photos" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Produktfotos komprimieren"
+          }
+        }
+      }
+    },
+    "Confirm a dialog, e.g. create a ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dialog bestätigen, z. B. Ticket anlegen"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weiter"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert"
+          }
+        }
+      }
+    },
+    "Copies the prompt for the selected ticket: `/ticket <ID>` if the repo has this command, otherwise a sentence with the file and the rules." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiert den Prompt für das gewählte Ticket: `/ticket <ID>`, wenn das Repo diesen Befehl hat, sonst einen Satz mit Datei und Regeln."
+          }
+        }
+      }
+    },
+    "Copy ID" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID kopieren"
+          }
+        }
+      }
+    },
+    "Copy Install Prompt" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Install-Prompt kopieren"
+          }
+        }
+      }
+    },
+    "Copy Prompt" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prompt kopieren"
+          }
+        }
+      }
+    },
+    "Copy Start Prompt" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start-Prompt kopieren"
+          }
+        }
+      }
+    },
+    "Copy Ticket ID" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticket-ID kopieren"
+          }
+        }
+      }
+    },
+    "Copy “%@” to paste into Claude (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ kopieren, zum Einfügen in Claude (%@)"
+          }
+        }
+      }
+    },
+    "Create" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anlegen"
+          }
+        }
+      }
+    },
+    "Create a new ticket (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Ticket anlegen (%@)"
+          }
+        }
+      }
+    },
+    "Create the template in a repo without a backlog" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In einem Repo ohne Backlog die Vorlage anlegen"
+          }
+        }
+      }
+    },
+    "Customers see the shipping costs only on the last page. Many leave there." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Versandkosten erscheinen erst auf der letzten Seite. Viele springen dort ab."
+          }
+        }
+      }
+    },
+    "Customize Columns" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spalten anpassen"
+          }
+        }
+      }
+    },
+    "Dark mode for the order page" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark Mode für die Bestellseite"
+          }
+        }
+      }
+    },
+    "Decided whether we want this" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entschieden, ob wir das wollen"
+          }
+        }
+      }
+    },
+    "Defines columns, colors, symbols and allowed transitions. Without a `folder` under `done`, finished tickets stay where they are." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legt Spalten, Farben, Symbole und erlaubte Wechsel fest. Ohne `folder` bei `done` bleiben erledigte Tickets im Ordner."
+          }
+        }
+      }
+    },
+    "Description" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beschreibung"
+          }
+        }
+      }
+    },
+    "Designed and built by" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gestaltet und gebaut von"
+          }
+        }
+      }
+    },
+    "Direct" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Direkt"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erledigt"
+          }
+        }
+      }
+    },
+    "Drag a card into the Trash column or right-click it and choose “Move to Trash”. The file moves to the `trash:` folder from `board.yml`." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zieh eine Karte in die Spalte Papierkorb oder wähle per Rechtsklick „In den Papierkorb“. Die Datei wandert in den `trash:`-Ordner aus `board.yml`."
+          }
+        }
+      }
+    },
+    "Drag a card to another column. Bosun changes one line in the file, commits it and pushes in the background." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zieh eine Karte in eine andere Spalte. Bosun ändert eine Zeile in der Datei, committet und pusht im Hintergrund."
+          }
+        }
+      }
+    },
+    "Drag this card to another column" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Karte in eine andere Spalte ziehen"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
+          }
+        }
+      }
+    },
+    "Every ticket is a Markdown file in your repo. Bosun has no database and no account." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jedes Ticket ist eine Markdown-Datei in deinem Repo. Bosun hat keine Datenbank und kein Konto."
+          }
+        }
+      }
+    },
+    "Every ticket is a Markdown file. When you move a card, Bosun changes one line in that file and commits it. Undo with ⌘Z." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jedes Ticket ist eine Markdown-Datei. Verschiebst du eine Karte, ändert Bosun eine Zeile in dieser Datei und committet sie. Rückgängig mit ⌘Z."
+          }
+        }
+      }
+    },
+    "Everything is already set up here." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier ist schon alles eingerichtet."
+          }
+        }
+      }
+    },
+    "Existing targets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorhandene Targets"
+          }
+        }
+      }
+    },
+    "Existing values" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorhandene Werte"
+          }
+        }
+      }
+    },
+    "Expand" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausklappen"
+          }
+        }
+      }
+    },
+    "Expand %@, or drag to reorder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ aufklappen, oder ziehen zum Umsortieren"
+          }
+        }
+      }
+    },
+    "Field **%@**: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Feld **%@**: %@"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ablage"
+          }
+        }
+      }
+    },
+    "Files" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dateien"
+          }
+        }
+      }
+    },
+    "Filter" : {
+      "shouldTranslate" : false
+    },
+    "Filter by prefix, severity or target" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach Präfix, Severity oder Target filtern"
+          }
+        }
+      }
+    },
+    "Finding Projects" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekte finden"
+          }
+        }
+      }
+    },
+    "Finished tickets and tickets in the trash." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erledigte Tickets und Tickets im Papierkorb."
+          }
+        }
+      }
+    },
+    "Folder for sorted-out tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner für aussortierte Tickets"
+          }
+        }
+      }
+    },
+    "Footer: update social links" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Footer: Social-Links aktualisieren"
+          }
+        }
+      }
+    },
+    "For the heading of the README" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für die Überschrift der README"
+          }
+        }
+      }
+    },
+    "Forward" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor"
+          }
+        }
+      }
+    },
+    "Forward (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor (%@)"
+          }
+        }
+      }
+    },
+    "Gift cards" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gutscheine"
+          }
+        }
+      }
+    },
+    "Git is not installed on this Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git ist auf diesem Mac nicht installiert."
+          }
+        }
+      }
+    },
+    "Git is not installed, not committed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git ist nicht installiert, nicht committet"
+          }
+        }
+      }
+    },
+    "Git says: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git meldet: %@"
+          }
+        }
+      }
+    },
+    "GitHub and GitLab are trademarks of their owners. Bosun is not affiliated with GitHub, GitLab or Anthropic." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub und GitLab sind Marken ihrer Eigentümer. Bosun steht in keiner Verbindung zu GitHub, GitLab oder Anthropic."
+          }
+        }
+      }
+    },
+    "Handing Over to Claude" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Claude-Übergabe"
+          }
+        }
+      }
+    },
+    "Help" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfe"
+          }
+        }
+      }
+    },
+    "Help: shortcuts, projects, sync (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hilfe: Tastenkürzel, Projekte, Abgleich (%@)"
+          }
+        }
+      }
+    },
+    "Hide" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausblenden"
+          }
+        }
+      }
+    },
+    "Hide %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ausblenden"
+          }
+        }
+      }
+    },
+    "Hide Sidebar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste ausblenden"
+          }
+        }
+      }
+    },
+    "Hide sidebar (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste ausblenden (%@)"
+          }
+        }
+      }
+    },
+    "High" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoch"
+          }
+        }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verlauf"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
+    "ID" : {
+      "shouldTranslate" : false
+    },
+    "ID %@ instead of %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID %@ statt %@"
+          }
+        }
+      }
+    },
+    "ID, title, severity, target" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID, Titel, Severity, Target"
+          }
+        }
+      }
+    },
+    "IDs" : {
+      "shouldTranslate" : false
+    },
+    "Idea" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Idee"
+          }
+        }
+      }
+    },
+    "If `board.yml` has no `trash:` entry, there is no trash. Bosun never deletes a file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hat `board.yml` keinen `trash:`-Eintrag, gibt es keinen Papierkorb. Bosun löscht nie eine Datei."
+          }
+        }
+      }
+    },
+    "If a repo has no backlog yet, “File › Set Up Backlog…” creates the folder, `board.yml`, a README and commands for Claude Code." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hat ein Repo noch kein Backlog, legt „Ablage › Backlog einrichten …“ Ordner, `board.yml`, README und Befehle für Claude Code an."
+          }
+        }
+      }
+    },
+    "If code is coming along too, Bosun shows a notice with a button. Nothing is pulled until you click it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kommt auch Code mit, zeigt Bosun einen Hinweis mit Knopf. Geholt wird erst, wenn du klickst."
+          }
+        }
+      }
+    },
+    "If only ticket files arrive from the remote, Bosun pulls them on its own. You can turn this off in the settings under “Sync”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kommen vom Remote nur Ticket-Dateien, holt Bosun sie von selbst. Abschalten kannst du das in den Einstellungen unter „Abgleich“."
+          }
+        }
+      }
+    },
+    "If only tickets arrive, Bosun pulls them on its own. If code is coming along too, Bosun shows a notice with a button. Bosun uses the Git sign-in of this Mac and has no sign-in of its own." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kommen nur Tickets an, holt Bosun sie von selbst. Kommt auch Code mit, zeigt Bosun einen Hinweis mit Knopf. Bosun nutzt dafür die Git-Anmeldung dieses Macs, eine eigene Anmeldung gibt es nicht."
+          }
+        }
+      }
+    },
+    "If the `README.md` of the backlog shows a ticket as a Markdown code block with frontmatter, %@ uses its fields and sections." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt die `README.md` des Backlogs ein Ticket als Markdown-Codeblock mit Frontmatter, übernimmt %@ dessen Felder und Abschnitte."
+          }
+        }
+      }
+    },
+    "In Progress" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Arbeit"
+          }
+        }
+      }
+    },
+    "In front of every ticket ID, e.g. APP-01. 1–6 uppercase letters." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vor jeder Ticket-ID, z. B. APP-01. 1–6 Großbuchstaben."
+          }
+        }
+      }
+    },
+    "In short: what is missing or in the way" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurz, was fehlt oder stört"
+          }
+        }
+      }
+    },
+    "In the settings you choose folders in which Bosun looks for repos on its own. The repos it finds appear in the sidebar." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Einstellungen legst du Ordner fest, in denen Bosun selbst nach Repos sucht. Gefundene Repos erscheinen in der Seitenleiste."
+          }
+        }
+      }
+    },
+    "Install…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installieren …"
+          }
+        }
+      }
+    },
+    "Keyboard Shortcuts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tastenkürzel"
+          }
+        }
+      }
+    },
+    "Last 30 days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzte 30 Tage"
+          }
+        }
+      }
+    },
+    "Last 7 days" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzte 7 Tage"
+          }
+        }
+      }
+    },
+    "Last synced %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt abgeglichen %@"
+          }
+        }
+      }
+    },
+    "Last synced %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzter Abgleich %@."
+          }
+        }
+      }
+    },
+    "Latest changes pulled %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stand %@ geholt"
+          }
+        }
+      }
+    },
+    "Loading %@…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lade %@ …"
+          }
+        }
+      }
+    },
+    "Low" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niedrig"
+          }
+        }
+      }
+    },
+    "Made for working with AI agents" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gemacht für die Arbeit mit KI-Agenten"
+          }
+        }
+      }
+    },
+    "Made with SwiftUI and Claude Code." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gebaut mit SwiftUI und Claude Code."
+          }
+        }
+      }
+    },
+    "Markdown with frontmatter (`id`, `title`, `status` …). Bosun only changes frontmatter lines, never the text below." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown mit Frontmatter (`id`, `title`, `status` …). Bosun ändert nur Frontmatter-Zeilen, nie den Text darunter."
+          }
+        }
+      }
+    },
+    "Medium" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittel"
+          }
+        }
+      }
+    },
+    "Menu Bar Icon" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbol in der Menüleiste"
+          }
+        }
+      }
+    },
+    "Mode" : {
+      "shouldTranslate" : false
+    },
+    "More Projects" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weitere Projekte"
+          }
+        }
+      }
+    },
+    "Move cards, get commits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karte ziehen, Commit fertig"
+          }
+        }
+      }
+    },
+    "Move colors into design tokens" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farben in Design-Tokens auslagern"
+          }
+        }
+      }
+    },
+    "Move through the sidebar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Seitenleiste wechseln"
+          }
+        }
+      }
+    },
+    "Move to" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewegen nach"
+          }
+        }
+      }
+    },
+    "Move to Trash" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In den Papierkorb"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "shouldTranslate" : false
+    },
+    "Name of the new file" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "So heißt die neue Datei"
+          }
+        }
+      }
+    },
+    "New" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu"
+          }
+        }
+      }
+    },
+    "New Prefix…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Präfix …"
+          }
+        }
+      }
+    },
+    "New Ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Ticket"
+          }
+        }
+      }
+    },
+    "New Ticket…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Ticket …"
+          }
+        }
+      }
+    },
+    "New ticket in “%@”" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neues Ticket in „%@“"
+          }
+        }
+      }
+    },
+    "Newsletter form rejects valid addresses" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Newsletter-Formular lehnt gültige Adressen ab"
+          }
+        }
+      }
+    },
+    "No Projects Yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Projekte"
+          }
+        }
+      }
+    },
+    "No Status Changes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Statuswechsel"
+          }
+        }
+      }
+    },
+    "No backlog yet? Bosun sets one up in the next step." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch kein Backlog? Bosun richtet es im nächsten Schritt ein."
+          }
+        }
+      }
+    },
+    "No component contains a hex value" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Komponente enthält einen Hex-Wert"
+          }
+        }
+      }
+    },
+    "No folder selected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Ordner gewählt"
+          }
+        }
+      }
+    },
+    "No force, no reset, no stash, no branch switching. Whatever Git cannot merge cleanly is left to you." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein force, kein reset, kein stash, kein Branch-Wechsel. Was Git nicht sauber zusammenführen kann, bleibt dir überlassen."
+          }
+        }
+      }
+    },
+    "No frontmatter found: the file does not start with a --- block." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Frontmatter gefunden: Die Datei beginnt nicht mit einem ---Block."
+          }
+        }
+      }
+    },
+    "No matches" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Treffer"
+          }
+        }
+      }
+    },
+    "No plan and no result yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Plan und noch kein Ergebnis."
+          }
+        }
+      }
+    },
+    "No plan yet. Claude writes it here before building." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch kein Plan. Claude schreibt ihn vor dem Bauen hierher."
+          }
+        }
+      }
+    },
+    "No prefix" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Präfix"
+          }
+        }
+      }
+    },
+    "No projects yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Projekte."
+          }
+        }
+      }
+    },
+    "No status changes in Git yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Statuswechsel in Git."
+          }
+        }
+      }
+    },
+    "No text below the frontmatter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Text unter dem Frontmatter."
+          }
+        }
+      }
+    },
+    "No Ticket Selected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Ticket ausgewählt"
+          }
+        }
+      }
+    },
+    "No tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Tickets"
+          }
+        }
+      }
+    },
+    "Not done and not waiting for an open ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht erledigt und wartet auf kein offenes Ticket"
+          }
+        }
+      }
+    },
+    "Not handed over" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht übergeben"
+          }
+        }
+      }
+    },
+    "Not pushed: this branch is not on the remote yet. Push it once yourself, then Bosun goes on." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gepusht: Dieser Branch liegt noch nicht auf dem Remote. Pushe ihn einmal selbst, dann macht Bosun weiter."
+          }
+        }
+      }
+    },
+    "Not pushed: this repo has commits that are not from Bosun. Push them yourself or with a right-click." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gepusht: In diesem Repo liegen Commits, die nicht von Bosun sind. Pushe sie selbst oder per Rechtsklick."
+          }
+        }
+      }
+    },
+    "Not readable: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht lesbar: %@"
+          }
+        }
+      }
+    },
+    "Not set up" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht eingerichtet"
+          }
+        }
+      }
+    },
+    "Not set up: no backlog yet. Select the project and set it up." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht eingerichtet: noch kein Backlog. Projekt wählen und einrichten."
+          }
+        }
+      }
+    },
+    "Not synced yet" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch nicht abgeglichen"
+          }
+        }
+      }
+    },
+    "Not synced yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch kein Abgleich."
+          }
+        }
+      }
+    },
+    "Nothing done in the last %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nichts erledigt in den letzten %@"
+          }
+        }
+      }
+    },
+    "Nothing moved in the selected period." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im gewählten Zeitraum hat sich nichts bewegt."
+          }
+        }
+      }
+    },
+    "Notification when a ticket moves to review" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mitteilung, wenn ein Ticket auf Review springt"
+          }
+        }
+      }
+    },
+    "On Hold" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf Eis"
+          }
+        }
+      }
+    },
+    "Once a day, Bosun asks GitHub for a new version." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einmal am Tag fragt Bosun bei GitHub nach einer neuen Version."
+          }
+        }
+      }
+    },
+    "Only applies to Bosun on this Mac. The status values in the ticket files and board.yml stay the same." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gilt nur in Bosun auf diesem Mac. Die Status-Werte in den Ticket-Dateien und die board.yml bleiben unverändert."
+          }
+        }
+      }
+    },
+    "Only ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur bereite"
+          }
+        }
+      }
+    },
+    "Only “Plan first”" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur „Plan zuerst“"
+          }
+        }
+      }
+    },
+    "Open" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Offen"
+          }
+        }
+      }
+    },
+    "Open %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ öffnen"
+          }
+        }
+      }
+    },
+    "Open Backlog…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog öffnen …"
+          }
+        }
+      }
+    },
+    "Open Bosun" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun öffnen"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Open in Claude Desktop" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Claude Desktop öffnen"
+          }
+        }
+      }
+    },
+    "Open in Editor" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Editor öffnen"
+          }
+        }
+      }
+    },
+    "Open on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf %@ öffnen"
+          }
+        }
+      }
+    },
+    "Open one repo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Repo öffnen"
+          }
+        }
+      }
+    },
+    "Opens Apple’s installer for the Command Line Tools, which include Git" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet Apples Installation der Command Line Tools, die Git enthalten"
+          }
+        }
+      }
+    },
+    "Opens a new Claude Code session in the repo with the prompt filled in. You send it yourself." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet eine neue Claude-Code-Session im Repo, der Prompt ist schon eingetragen. Abschicken tust du selbst."
+          }
+        }
+      }
+    },
+    "Out of scope" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht in Scope"
+          }
+        }
+      }
+    },
+    "Part of the file name. Slugs are usually in English." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teil des Dateinamens. Die Konvention will englische Slugs."
+          }
+        }
+      }
+    },
+    "Period" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeitraum"
+          }
+        }
+      }
+    },
+    "Plan first" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plan zuerst"
+          }
+        }
+      }
+    },
+    "Planned" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geplant"
+          }
+        }
+      }
+    },
+    "Prefix" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Präfix"
+          }
+        }
+      }
+    },
+    "Prefix: 1–6 uppercase letters (A–Z)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Präfix: 1–6 Großbuchstaben (A–Z)"
+          }
+        }
+      }
+    },
+    "Project" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekt"
+          }
+        }
+      }
+    },
+    "Project Folders" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektordner"
+          }
+        }
+      }
+    },
+    "Project name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektname"
+          }
+        }
+      }
+    },
+    "Project name is missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektname fehlt"
+          }
+        }
+      }
+    },
+    "Projects" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekte"
+          }
+        }
+      }
+    },
+    "Pull new tickets automatically" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Tickets automatisch holen"
+          }
+        }
+      }
+    },
+    "Pulled from the remote. Disappears once you open the ticket." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vom Remote geholt. Verschwindet, sobald du das Ticket öffnest."
+          }
+        }
+      }
+    },
+    "Push %lld Commits" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Commits pushen"
+          }
+        }
+      }
+    },
+    "Push 1 Commit" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 Commit pushen"
+          }
+        }
+      }
+    },
+    "Push failed (%@). Your changes are committed locally, Bosun will try again shortly." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Push fehlgeschlagen (%@). Die Änderungen sind lokal committet, Bosun versucht es gleich erneut."
+          }
+        }
+      }
+    },
+    "Push failed: %@. Bosun will try again." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Push fehlgeschlagen: %@. Bosun versucht es erneut."
+          }
+        }
+      }
+    },
+    "Pushing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird gepusht"
+          }
+        }
+      }
+    },
+    "Put Back" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurücklegen"
+          }
+        }
+      }
+    },
+    "Puts the value in quotes and commits." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setzt den Wert in Anführungszeichen und committet."
+          }
+        }
+      }
+    },
+    "Puts the values in quotes and commits." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Setzt die Werte in Anführungszeichen und committet."
+          }
+        }
+      }
+    },
+    "Quit Bosun" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun beenden"
+          }
+        }
+      }
+    },
+    "Recently Opened" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt geöffnet"
+          }
+        }
+      }
+    },
+    "Recently opened projects" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zuletzt geöffnete Projekte"
+          }
+        }
+      }
+    },
+    "Reload" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu laden"
+          }
+        }
+      }
+    },
+    "Reload (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu laden (%@)"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entfernen"
+          }
+        }
+      }
+    },
+    "Remove from List" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aus Liste entfernen"
+          }
+        }
+      }
+    },
+    "Remove the project folder; its projects disappear from the sidebar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projektordner entfernen; seine Projekte verschwinden aus der Seitenleiste"
+          }
+        }
+      }
+    },
+    "Rename…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Umbenennen …"
+          }
+        }
+      }
+    },
+    "Repair" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reparieren"
+          }
+        }
+      }
+    },
+    "Repo without prefixes: Bosun assigns the next number" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Repo ohne Präfix: Bosun vergibt die nächste Nummer"
+          }
+        }
+      }
+    },
+    "Report a Problem" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Problem melden"
+          }
+        }
+      }
+    },
+    "Reset Filters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filter zurücksetzen"
+          }
+        }
+      }
+    },
+    "Reset to the names from the repo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auf die Namen aus dem Repo zurücksetzen"
+          }
+        }
+      }
+    },
+    "Right-click a found project in the sidebar to hide it. You get it back in the settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gefundene Projekte blendest du per Rechtsklick in der Seitenleiste aus. Zurück holst du sie in den Einstellungen."
+          }
+        }
+      }
+    },
+    "Right-click the card in the trash and choose “Put Back”." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Per Rechtsklick auf die Karte im Papierkorb, „Zurücklegen“."
+          }
+        }
+      }
+    },
+    "Run `git fetch` once in the terminal inside the repo, then it works here too." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einmal im Repo `git fetch` im Terminal ausführen, danach klappt es auch hier."
+          }
+        }
+      }
+    },
+    "Sample Project" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beispielprojekt"
+          }
+        }
+      }
+    },
+    "Scan for Projects Again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekte neu suchen"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suchen"
+          }
+        }
+      }
+    },
+    "Search depth" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suchtiefe"
+          }
+        }
+      }
+    },
+    "Search the Board" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Board suchen"
+          }
+        }
+      }
+    },
+    "Search with suggestions" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suche mit Vorschlägen"
+          }
+        }
+      }
+    },
+    "See what Claude Code is working on, and hand over a ticket with one click." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du siehst, woran Claude Code arbeitet, und übergibst ein Ticket mit einem Klick."
+          }
+        }
+      }
+    },
+    "Set Up" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einrichten"
+          }
+        }
+      }
+    },
+    "Set Up Backlog…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog einrichten …"
+          }
+        }
+      }
+    },
+    "Set Up a Backlog" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog einrichten"
+          }
+        }
+      }
+    },
+    "Set up a backlog in a repo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backlog in einem Repo einrichten"
+          }
+        }
+      }
+    },
+    "Set up a file-based backlog in the Bosun format in this repo: prefix `%@-`, project “%@”, targets %@.\n\nCreate the following files exactly as they are. If one of them already exists, leave it unchanged and tell me which. The folders `backlog/done/` and `backlog/trash/` appear later on their own. Then commit exactly these files by path (never `git add -A`) with the message “Backlog set up” and push if there is a remote." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Richte in diesem Repo ein dateibasiertes Backlog im Format von Bosun ein: Präfix `%@-`, Projekt „%@“, Targets %@.\n\nLege die folgenden Dateien genau so an. Gibt es eine davon schon, lass sie unverändert und sag mir, welche. Die Ordner `backlog/done/` und `backlog/trash/` entstehen später von selbst. Danach committe genau diese Dateien per Pfad (nie `git add -A`) mit der Nachricht „Backlog eingerichtet“ und pushe, falls es ein Remote gibt."
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen"
+          }
+        }
+      }
+    },
+    "Settings (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen (%@)"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen …"
+          }
+        }
+      }
+    },
+    "Severity" : {
+      "shouldTranslate" : false
+    },
+    "Show" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einblenden"
+          }
+        }
+      }
+    },
+    "Show %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ einblenden"
+          }
+        }
+      }
+    },
+    "Show All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle einblenden"
+          }
+        }
+      }
+    },
+    "Show Card" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karte zeigen"
+          }
+        }
+      }
+    },
+    "Show Sidebar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste einblenden"
+          }
+        }
+      }
+    },
+    "Show all %lld" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle %lld anzeigen"
+          }
+        }
+      }
+    },
+    "Show hidden (%lld)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgeblendete zeigen (%lld)"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Show or Hide Sidebar" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste ein-/ausblenden"
+          }
+        }
+      }
+    },
+    "Show sidebar (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seitenleiste einblenden (%@)"
+          }
+        }
+      }
+    },
+    "Show what Claude is working on" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeigen, woran Claude gerade arbeitet"
+          }
+        }
+      }
+    },
+    "Signing in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anmeldung"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überspringen"
+          }
+        }
+      }
+    },
+    "Slug" : {
+      "shouldTranslate" : false
+    },
+    "Slug is missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slug fehlt"
+          }
+        }
+      }
+    },
+    "Sorting out" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aussortieren"
+          }
+        }
+      }
+    },
+    "Source" : {
+      "shouldTranslate" : false
+    },
+    "Source Code" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quellcode"
+          }
+        }
+      }
+    },
+    "Space" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leertaste"
+          }
+        }
+      }
+    },
+    "Start prompt for %@ copied. Paste it into Claude (⌘V)." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start-Prompt für %@ kopiert: in Claude einfügen (⌘V)"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "shouldTranslate" : false
+    },
+    "Status value in the files, always stays the same" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status-Wert in den Dateien, bleibt immer gleich"
+          }
+        }
+      }
+    },
+    "Suggestions appear after two letters" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorschläge erscheinen nach zwei Buchstaben"
+          }
+        }
+      }
+    },
+    "Switch project" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekt wechseln"
+          }
+        }
+      }
+    },
+    "Sync" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgleich"
+          }
+        }
+      }
+    },
+    "Sync with %@ failed: not signed in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgleich mit %@ geht nicht: Anmeldung fehlt"
+          }
+        }
+      }
+    },
+    "Sync with %@ failed: not signed in. %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgleich mit %@ geht nicht: Anmeldung fehlt. %@"
+          }
+        }
+      }
+    },
+    "Syncing with the Remote" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgleich mit dem Remote"
+          }
+        }
+      }
+    },
+    "System Settings…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemeinstellungen …"
+          }
+        }
+      }
+    },
+    "Target" : {
+      "shouldTranslate" : false
+    },
+    "Targets" : {
+      "shouldTranslate" : false
+    },
+    "Template for new tickets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorlage für neue Tickets"
+          }
+        }
+      }
+    },
+    "Ten example tickets to play with. Nothing in your repos changes." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zehn Beispiel-Tickets zum Ausprobieren. In deinen Repos ändert sich nichts."
+          }
+        }
+      }
+    },
+    "Text for Claude Code: creates the same files in the repo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Textbaustein für Claude Code: legt dieselben Dateien im Repo an"
+          }
+        }
+      }
+    },
+    "The card is in another column" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Karte liegt in einer anderen Spalte"
+          }
+        }
+      }
+    },
+    "The cart shows the shipping costs" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Warenkorb zeigt die Versandkosten"
+          }
+        }
+      }
+    },
+    "The checkout needs a provider before anything else can be built. Someone has to decide." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Checkout braucht einen Anbieter, bevor weitergebaut werden kann. Jemand muss entscheiden."
+          }
+        }
+      }
+    },
+    "The file is not UTF-8 encoded." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei ist nicht UTF-8-kodiert."
+          }
+        }
+      }
+    },
+    "The file shows the new status" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Datei steht der neue Status"
+          }
+        }
+      }
+    },
+    "The file was moved or deleted." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei wurde verschoben oder gelöscht."
+          }
+        }
+      }
+    },
+    "The folder %@ is not readable: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Ordner %@ ist nicht lesbar: %@"
+          }
+        }
+      }
+    },
+    "The frontmatter is not valid YAML (%lld fields). Bosun read it line by line, the values are correct." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Frontmatter ist kein gültiges YAML (%lld Felder). Bosun hat es Zeile für Zeile gelesen, die Angaben stimmen."
+          }
+        }
+      }
+    },
+    "The frontmatter is not valid YAML, Bosun read it line by line. Common cause: a colon followed by a space in an unquoted value." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Frontmatter ist kein gültiges YAML, Bosun hat es Zeile für Zeile gelesen. Häufige Ursache: ein Doppelpunkt mit Leerzeichen im Wert ohne Anführungszeichen."
+          }
+        }
+      }
+    },
+    "The frontmatter is not valid YAML, Bosun read it with its fallback parser." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frontmatter ist kein gültiges YAML, Bosun hat es mit dem Notfall-Leser gelesen."
+          }
+        }
+      }
+    },
+    "The frontmatter is not valid YAML. Bosun read it line by line, the values are correct." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Frontmatter ist kein gültiges YAML. Bosun hat es Zeile für Zeile gelesen, die Angaben stimmen."
+          }
+        }
+      }
+    },
+    "The new ticket could not be read back (%@). Please check the file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das neue Ticket ließ sich nicht wieder lesen (%@). Bitte die Datei prüfen."
+          }
+        }
+      }
+    },
+    "The order page is bright white at night." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Bestellseite ist nachts grellweiß."
+          }
+        }
+      }
+    },
+    "The page follows the system setting" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Seite folgt der Systemeinstellung"
+          }
+        }
+      }
+    },
+    "The product list loads 12 MB of images." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Produktliste lädt 12 MB Bilder."
+          }
+        }
+      }
+    },
+    "The product list loads less than 1 MB" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Produktliste lädt weniger als 1 MB"
+          }
+        }
+      }
+    },
+    "The project is still loading." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projekt wird noch geladen."
+          }
+        }
+      }
+    },
+    "The provider and the reason are written in this ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anbieter und Begründung stehen in diesem Ticket"
+          }
+        }
+      }
+    },
+    "The repo or folder in which the backlog should live. Bosun overwrites nothing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Repo oder der Ordner, in dem das Backlog liegen soll. Bosun überschreibt nichts."
+          }
+        }
+      }
+    },
+    "The search only finds exact product names." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Suche findet nur exakte Produktnamen."
+          }
+        }
+      }
+    },
+    "The target folder already contains a file %@. Nothing was changed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Zielordner gibt es schon eine Datei %@. Nichts geändert."
+          }
+        }
+      }
+    },
+    "The template %@ is missing from the app. Please reinstall Bosun." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Vorlage %@ fehlt in der App. Bitte Bosun neu installieren."
+          }
+        }
+      }
+    },
+    "The total never changes on the last page" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Summe ändert sich auf der letzten Seite nicht mehr"
+          }
+        }
+      }
+    },
+    "The transition %@ → %@ names a column that does not exist." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wechsel %@ → %@ nennt eine Spalte, die es nicht gibt."
+          }
+        }
+      }
+    },
+    "The update did not work" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren ging nicht"
+          }
+        }
+      }
+    },
+    "There are new commits both here and on %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hier und auf %@ gibt es neue Commits"
+          }
+        }
+      }
+    },
+    "There is nothing in the Git history yet." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In der Git-Historie steht noch nichts."
+          }
+        }
+      }
+    },
+    "There was a conflict while merging. Bosun stopped and changed nothing. Please run `git pull` in the terminal." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beim Zusammenführen gab es einen Konflikt. Bosun hat abgebrochen und nichts verändert. Bitte im Terminal `git pull` ausführen."
+          }
+        }
+      }
+    },
+    "Ticket" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticket"
+          }
+        }
+      }
+    },
+    "Ticket File" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei"
+          }
+        }
+      }
+    },
+    "Ticket No Longer There" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticket nicht mehr da"
+          }
+        }
+      }
+    },
+    "Ticket not created: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticket nicht angelegt: %@"
+          }
+        }
+      }
+    },
+    "Title" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel"
+          }
+        }
+      }
+    },
+    "Title is missing" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titel fehlt"
+          }
+        }
+      }
+    },
+    "Today" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heute"
+          }
+        }
+      }
+    },
+    "Trash" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papierkorb"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut versuchen"
+          }
+        }
+      }
+    },
+    "Try the sample board" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beispiel-Board ausprobieren"
+          }
+        }
+      }
+    },
+    "Two links in the footer lead nowhere." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwei Links im Footer führen ins Leere."
+          }
+        }
+      }
+    },
+    "Two tools assigned the same number. Rename one of the files and change the ID in its frontmatter." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwei Werkzeuge haben dieselbe Nummer vergeben. Eine der Dateien umbenennen, auch die ID im Frontmatter."
+          }
+        }
+      }
+    },
+    "Under `~/.claude/projects/` Bosun only reads when a session was last written to. It installs nothing and stores nothing." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun liest unter `~/.claude/projects/` nur, wann eine Session zuletzt geschrieben wurde. Es installiert nichts und speichert nichts."
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rückgängig"
+          }
+        }
+      }
+    },
+    "Undo the last change (%@)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letzte Änderung zurücknehmen (%@)"
+          }
+        }
+      }
+    },
+    "Undone: %@ is back in its place" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rückgängig: %@ wieder an seinem Platz"
+          }
+        }
+      }
+    },
+    "Undone: %@ is back to %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rückgängig: %@ wieder %@"
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbekannt"
+          }
+        }
+      }
+    },
+    "Update" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktualisieren"
+          }
+        }
+      }
+    },
+    "Use Original Name" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ursprünglichen Namen verwenden"
+          }
+        }
+      }
+    },
+    "View" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Darstellung"
+          }
+        }
+      }
+    },
+    "Waiting for" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet auf"
+          }
+        }
+      }
+    },
+    "Waiting for an update, then Bosun pushes on its own." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartet aufs Aktualisieren, danach pusht Bosun von selbst."
+          }
+        }
+      }
+    },
+    "Was waiting for, now ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wartete auf, jetzt bereit"
+          }
+        }
+      }
+    },
+    "Welcome to Bosun" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Willkommen bei Bosun"
+          }
+        }
+      }
+    },
+    "What Bosun never does" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was Bosun nie tut"
+          }
+        }
+      }
+    },
+    "What Claude is working on" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Woran Claude arbeitet"
+          }
+        }
+      }
+    },
+    "What counts as a backlog" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Was als Backlog zählt"
+          }
+        }
+      }
+    },
+    "When someone else changes a status, an alert appears. When a ticket moves to review, you get a notification. You can turn both off in the settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ändert jemand anderes einen Status, erscheint ein Hinweis. Springt ein Ticket auf Review, kommt eine Mitteilung. Beides schaltest du in den Einstellungen ab."
+          }
+        }
+      }
+    },
+    "Where are your projects?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wo liegen deine Projekte?"
+          }
+        }
+      }
+    },
+    "Which finished tickets are shown" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welche erledigten Tickets angezeigt werden"
+          }
+        }
+      }
+    },
+    "Which parts of the project a ticket can concern, separated by commas" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welche Teile des Projekts ein Ticket betreffen kann, mit Komma getrennt"
+          }
+        }
+      }
+    },
+    "With %@ you pick a repo directly. Bosun finds the backlog folder inside it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit %@ wählst du ein Repo direkt. Den Backlog-Ordner darin findet Bosun selbst."
+          }
+        }
+      }
+    },
+    "With a prefix like `APP-64` or just a number like `003`. %@ continues the way the existing tickets do it." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Präfix wie `APP-64` oder nur als Nummer wie `003`. %@ zählt weiter, wie die vorhandenen Tickets es tun."
+          }
+        }
+      }
+    },
+    "With the icon, Bosun keeps running when you close the window. Quit with %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Symbol läuft Bosun weiter, wenn du das Fenster schließt. Beenden mit %@."
+          }
+        }
+      }
+    },
+    "Without a trash" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Papierkorb"
+          }
+        }
+      }
+    },
+    "Work on ticket %@ (%@) following the rules in backlog/README.md." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeite das Ticket %@ (%@) nach den Regeln in backlog/README.md."
+          }
+        }
+      }
+    },
+    "You can change this later in the settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das kannst du später in den Einstellungen ändern."
+          }
+        }
+      }
+    },
+    "Your files stay the source" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Dateien bleiben die Quelle"
+          }
+        }
+      }
+    },
+    "Your own changes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigene Änderungen"
+          }
+        }
+      }
+    },
+    "_(empty)_" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "_(leer)_"
+          }
+        }
+      }
+    },
+    "`backlog/` with tickets or a `board.yml`, otherwise `docs/backlog/`, otherwise `docs/tickets/` with a `board.yml`." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "`backlog/` mit Tickets oder `board.yml`, sonst `docs/backlog/`, sonst `docs/tickets/` mit `board.yml`."
+          }
+        }
+      }
+    },
+    "`board.yml`" : {
+      "shouldTranslate" : false
+    },
+    "`columns` is missing or empty." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "`columns` fehlt oder ist leer."
+          }
+        }
+      }
+    },
+    "`transitions` must be `any` or a list." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "`transitions` ist `any` oder eine Liste."
+          }
+        }
+      }
+    },
+    "and %lld more" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "und %lld weitere"
+          }
+        }
+      }
+    },
+    "blocked_by: starts once %@ is done." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "blocked_by: Startet erst, wenn %@ erledigt ist."
+          }
+        }
+      }
+    },
+    "board.yml is not valid YAML: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "board.yml ist kein gültiges YAML: %@"
+          }
+        }
+      }
+    },
+    "colon at the end of the value" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doppelpunkt am Ende des Werts"
+          }
+        }
+      }
+    },
+    "colon followed by a space in the value" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doppelpunkt mit Leerzeichen im Wert"
+          }
+        }
+      }
+    },
+    "e.g. APP" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. APP"
+          }
+        }
+      }
+    },
+    "e.g. App, Website, Repo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. App, Website, Repo"
+          }
+        }
+      }
+    },
+    "e.g. workspace, deck" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "z. B. workspace, deck"
+          }
+        }
+      }
+    },
+    "from %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von %@"
+          }
+        }
+      }
+    },
+    "from the remote" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vom Remote"
+          }
+        }
+      }
+    },
+    "git %@ failed." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "git %@ ist fehlgeschlagen."
+          }
+        }
+      }
+    },
+    "ignored by Git, not committed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "von Git ignoriert, nicht committet"
+          }
+        }
+      }
+    },
+    "macOS asks once whether Bosun may access the folder. Your files never leave your Mac, except to your own Git remote." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS fragt einmal, ob Bosun auf den Ordner zugreifen darf. Deine Dateien verlassen den Mac nie, außer zu deinem eigenen Git-Remote."
+          }
+        }
+      }
+    },
+    "macOS is blocking notifications from Bosun." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS blockiert Mitteilungen von Bosun."
+          }
+        }
+      }
+    },
+    "maxsteinwender.com" : {
+      "shouldTranslate" : false
+    },
+    "mode: plan-first. Claude writes a plan first and builds after your approval." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "mode: plan-first. Claude schreibt erst einen Plan, gebaut wird nach deiner Freigabe."
+          }
+        }
+      }
+    },
+    "new in" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "neu in"
+          }
+        }
+      }
+    },
+    "no remote, nothing to sync" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kein Remote, nichts abzugleichen"
+          }
+        }
+      }
+    },
+    "no response" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "keine Antwort"
+          }
+        }
+      }
+    },
+    "not a Git repo, not committed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "kein Git-Repo, nicht committet"
+          }
+        }
+      }
+    },
+    "not in this backlog" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht in diesem Backlog"
+          }
+        }
+      }
+    },
+    "not reachable" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "nicht erreichbar"
+          }
+        }
+      }
+    },
+    "optional" : {
+      "shouldTranslate" : false
+    },
+    "ready" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bereit"
+          }
+        }
+      }
+    },
+    "short-and-clear" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "englisch-und-kurz"
+          }
+        }
+      }
+    },
+    "stays as it is" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bleibt unverändert"
+          }
+        }
+      }
+    },
+    "the remote" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "dem Remote"
+          }
+        }
+      }
+    },
+    "waiting for %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "wartet auf %@"
+          }
+        }
+      }
+    },
+    "working" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "arbeitet"
+          }
+        }
+      }
+    },
+    "•" : {
+      "shouldTranslate" : false
+    }
+  },
+  "version" : "1.1"
+}

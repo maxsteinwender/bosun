@@ -1,0 +1,24 @@
+name: Something is broken
+description: Tell me what went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Screenshots help. Please remove anything private from your tickets first.
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I see it too?
+      placeholder: |
+        1. Open …
+        2. Drag …
+  - type: input
+    id: version
+    attributes:
+      label: Bosun and macOS version
+      description: The Bosun version is in the About window.
+      placeholder: Bosun 1.4, macOS 26.2, Apple silicon
+    validations: { required: true }

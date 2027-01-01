@@ -1,0 +1,13 @@
+# Columns of the board in Bosun. Bosun reads this file and follows changes right away.
+# Here every card can be dragged into every column.
+columns:
+  - { status: blocked, title: Blocked, symbol: hand.raised, color: red }
+  - { status: open, title: Open, symbol: circle, color: green }
+  - { status: planned, title: Planned, symbol: list.bullet.clipboard, color: yellow }
+  - { status: in-progress, title: In Progress, symbol: hammer, color: blue }
+  - { status: review, title: Review, symbol: eye, color: purple }
+  - { status: done, title: Done, symbol: checkmark.circle, color: gray }
+  - { status: parked, title: On Hold, symbol: snowflake, color: cyan, collapsed: true }
+done: { status: done, folder: done }
+trash: { folder: trash }
+transitions: any

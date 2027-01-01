@@ -1,0 +1,13 @@
+# Spalten des Boards in Bosun. Bosun liest diese Datei und folgt Änderungen sofort.
+# Hier darf jede Karte in jede Spalte gezogen werden.
+columns:
+  - { status: blocked, title: Blockiert, symbol: hand.raised, color: red }
+  - { status: open, title: Offen, symbol: circle, color: green }
+  - { status: planned, title: Geplant, symbol: list.bullet.clipboard, color: yellow }
+  - { status: in-progress, title: In Arbeit, symbol: hammer, color: blue }
+  - { status: review, title: Review, symbol: eye, color: purple }
+  - { status: done, title: Erledigt, symbol: checkmark.circle, color: gray }
+  - { status: parked, title: Auf Eis, symbol: snowflake, color: cyan, collapsed: true }
+done: { status: done, folder: done }
+trash: { folder: trash }
+transitions: any

@@ -1,0 +1,9 @@
+// Signing for everyone who builds Bosun from source: "Sign to Run Locally", no Apple account needed.
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = -
+DEVELOPMENT_TEAM =
+
+// Optional and not in Git. With your own team, macOS remembers folder permissions across builds:
+//   CODE_SIGN_IDENTITY = Apple Development
+//   DEVELOPMENT_TEAM = ABCDE12345
+#include? "Local.xcconfig"

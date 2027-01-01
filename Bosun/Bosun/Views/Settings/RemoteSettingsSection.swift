@@ -8,6 +8,7 @@ struct RemoteSettingsSection: View {
     var body: some View {
         Section {
             Toggle("Pull new tickets automatically", isOn: $autoPull)
+                .help("If only tickets arrive, Bosun pulls them on its own. If code is coming along too, Bosun shows a notice with a button. Bosun uses the Git sign-in of this Mac and has no sign-in of its own.")
             ForEach(projects.projects.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }) { project in
                 if let store = projects.store(for: project) {
                     RemoteProjectRow(name: project.name, store: store)
@@ -15,10 +16,6 @@ struct RemoteSettingsSection: View {
             }
         } header: {
             Text("Sync")
-        } footer: {
-            Text("If only tickets arrive, Bosun pulls them on its own. If code is coming along too, Bosun shows a notice with a button. Bosun uses the Git sign-in of this Mac and has no sign-in of its own.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
         }
     }
 

@@ -11,27 +11,6 @@ nonisolated enum BosunShortcut: String, CaseIterable, Identifiable, Sendable {
     case settings, help
     case showBosun, quit
 
-    /// Where the shortcut lives. Order = order on the Help page.
-    enum Group: String, CaseIterable, Identifiable, Sendable {
-        case file, edit, view, board, claude, app, menuBar
-
-        var id: String { rawValue }
-
-        var title: String {
-            switch self {
-            case .file: String(localized: "File")
-            case .edit: String(localized: "Edit")
-            case .view: String(localized: "View")
-            case .board: "Board"
-            case .claude: "Claude"
-            case .app: "Bosun"
-            case .menuBar: String(localized: "Menu Bar Icon")
-            }
-        }
-
-        var shortcuts: [BosunShortcut] { BosunShortcut.allCases.filter { $0.group == self } }
-    }
-
     var id: String { rawValue }
 
     /// Name of the menu item or button.
@@ -54,16 +33,9 @@ nonisolated enum BosunShortcut: String, CaseIterable, Identifiable, Sendable {
         }
     }
 
-    var group: Group {
-        switch self {
-        case .newTicket, .openBacklog: .file
-        case .undo, .find: .edit
-        case .back, .forward, .toggleSidebar: .view
-        case .reload: .board
-        case .copyStartPrompt, .openInClaude: .claude
-        case .settings, .help: .app
-        case .showBosun, .quit: .menuBar
-        }
+    /// Name on the Help page. ⌘B only works in the menu of the menu bar icon, so that is part of the name there.
+    var helpTitle: String {
+        self == .showBosun ? "\(title) (\(String(localized: "Menu Bar Icon")))" : title
     }
 
     var key: KeyEquivalent {

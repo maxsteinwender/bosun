@@ -35,10 +35,6 @@ struct ColumnCustomizationSection: View {
             }
         } header: {
             Text("Customize Columns")
-        } footer: {
-            Text("Only applies to Bosun on this Mac. The status values in the ticket files and board.yml stay the same.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
         }
     }
 

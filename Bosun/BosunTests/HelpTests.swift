@@ -22,9 +22,10 @@ struct BosunShortcutTests {
         #expect(BosunShortcut.help.label == "⌘?")
     }
 
-    @Test func everyGroupHasShortcutsAndEveryShortcutAGroup() {
-        #expect(BosunShortcut.Group.allCases.allSatisfy { !$0.shortcuts.isEmpty })
-        #expect(BosunShortcut.Group.allCases.flatMap(\.shortcuts).count == BosunShortcut.allCases.count)
+    /// ⌘B only works in the menu of the menu bar icon. The Help page has to say so.
+    @Test func helpSaysWhereTheMenuBarShortcutWorks() {
+        #expect(BosunShortcut.showBosun.helpTitle == "Open Bosun (Menu Bar Icon)")
+        #expect(BosunShortcut.find.helpTitle == BosunShortcut.find.title)
     }
 }
 
@@ -79,10 +80,12 @@ struct HelpSnapshotTests {
     func snapshotsOfHelp() async throws {
         for appearance in [NSAppearance.Name.aqua, .darkAqua] {
             try await snapshot(HelpView(projects: PreviewData.discoveredProjectList).background(Color.boardBackground),
-                               size: CGSize(width: 640, height: 2200), name: "help", appearance: appearance)
+                               size: CGSize(width: 640, height: 1500), name: "help", appearance: appearance)
+            try await snapshot(SettingsView(projects: PreviewData.discoveredProjectList).background(Color.boardBackground),
+                               size: CGSize(width: 640, height: 1300), name: "settings", appearance: appearance)
         }
         try await snapshot(HelpView(projects: PreviewData.projectList).background(Color.boardBackground),
-                           size: CGSize(width: 420, height: 2600), name: "help-narrow", appearance: .aqua)
+                           size: CGSize(width: 420, height: 1700), name: "help-narrow", appearance: .aqua)
 
         for (width, name) in [(1400.0, "board-wide"), (900.0, "board-narrow")] {
             let projects = PreviewData.projectList

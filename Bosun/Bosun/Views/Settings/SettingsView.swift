@@ -38,10 +38,7 @@ struct SettingsView: View {
 
             Section {
                 Toggle("Menu Bar Icon", isOn: $showsMenuBarExtra)
-            } footer: {
-                Text("With the icon, Bosun keeps running when you close the window. Quit with \(BosunShortcut.quit.label).")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
+                    .help("With the icon, Bosun keeps running when you close the window. Quit with \(BosunShortcut.quit.label).")
             }
 
             Section("Alerts") {
@@ -120,6 +117,7 @@ extension SettingsView {
             }
             HStack {
                 Button("Add Folder…") { isChoosingRoot = true }
+                    .help("Bosun finds every repo with a backlog inside and shows it in the sidebar.")
                 Spacer()
                 if !projects.hiddenPaths.isEmpty {
                     Button("Show hidden (\(projects.hiddenPaths.count))") {
@@ -129,10 +127,6 @@ extension SettingsView {
             }
         } header: {
             Text("Project Folders")
-        } footer: {
-            Text("Bosun finds every repo with a backlog inside and shows it in the sidebar.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
         }
     }
 }

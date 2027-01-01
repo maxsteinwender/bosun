@@ -849,6 +849,26 @@
         }
       }
     },
+    "`board.yml` defines columns, colors, symbols and allowed transitions:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "`board.yml` legt Spalten, Farben, Symbole und erlaubte Wechsel fest:"
+          }
+        }
+      }
+    },
+    "A backlog is a folder `backlog/`, `docs/backlog/` or, with a `board.yml`, `docs/tickets/`." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ein Backlog ist ein Ordner `backlog/`, `docs/backlog/` oder, mit einer `board.yml`, `docs/tickets/`."
+          }
+        }
+      }
+    },
     "A Kanban board for the tickets in your repos." : {
       "localizations" : {
         "de" : {
@@ -859,32 +879,12 @@
         }
       }
     },
-    "A single repo" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Einzelnes Repo"
-          }
-        }
-      }
-    },
     "A status appears twice in `columns`." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ein Status kommt in `columns` doppelt vor."
-          }
-        }
-      }
-    },
-    "A ticket is a file" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ein Ticket ist eine Datei"
           }
         }
       }
@@ -1029,16 +1029,6 @@
         }
       }
     },
-    "Alerts and notifications" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hinweise und Mitteilungen"
-          }
-        }
-      }
-    },
     "All" : {
       "localizations" : {
         "de" : {
@@ -1075,16 +1065,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alle Links im Footer funktionieren"
-          }
-        }
-      }
-    },
-    "All shortcuts are in the menus as well. Those under “Menu Bar Icon” work in the menu of the Bosun icon at the top right." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alle Kürzel stehen auch in den Menüs. Die Kürzel unter „Symbol in der Menüleiste“ gelten im Menü des Bosun-Symbols oben rechts."
           }
         }
       }
@@ -1252,16 +1232,6 @@
         }
       }
     },
-    "Bosun commits status changes and new tickets right away and pushes them in the background. If commits that are not from Bosun are waiting too, nothing goes out until you push, e.g. with a right-click on the project. The arrow icon in the sidebar shows the state." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bosun committet Statuswechsel und neue Tickets sofort und pusht sie im Hintergrund. Warten auch Commits, die nicht von Bosun sind, geht nichts raus, bis du pushst, z. B. per Rechtsklick auf das Projekt. Das Pfeil-Symbol in der Seitenleiste zeigt den Stand."
-          }
-        }
-      }
-    },
     "Bosun creates the template: a `backlog` folder with columns and rules, plus the commands for Claude Code. The board then appears here." : {
       "localizations" : {
         "de" : {
@@ -1302,12 +1272,12 @@
         }
       }
     },
-    "Bosun looks %lld levels deep: project folder › repo › `docs` › `backlog`. If a repo is deeper, add the folder above it as a project folder of its own." : {
+    "Bosun looks %lld levels deep inside your project folders." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bosun schaut %lld Ebenen tief: Projektordner › Repo › `docs` › `backlog`. Liegt ein Repo tiefer, füge den Ordner darüber als eigenen Projektordner hinzu."
+            "value" : "Bosun sucht in deinen Projektordnern %lld Ebenen tief."
           }
         }
       }
@@ -1332,6 +1302,16 @@
         }
       }
     },
+    "Bosun only changes the frontmatter of a ticket, never the text below." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bosun ändert nur das Frontmatter eines Tickets, nie den Text darunter."
+          }
+        }
+      }
+    },
     "Bosun only looks at when Claude’s session logs were last written to and installs nothing." : {
       "localizations" : {
         "de" : {
@@ -1342,12 +1322,12 @@
         }
       }
     },
-    "Bosun pulls tickets on its own" : {
+    "Bosun only pulls ticket files on its own. Code waits for your click." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tickets holt Bosun selbst"
+            "value" : "Von selbst holt Bosun nur Ticket-Dateien. Code wartet auf deinen Klick."
           }
         }
       }
@@ -1362,12 +1342,12 @@
         }
       }
     },
-    "Bosun uses the Git sign-in of this Mac. It has no sign-in of its own." : {
+    "Both open a form on GitHub. What you send there is public." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bosun nutzt die Git-Anmeldung dieses Macs. Eine eigene Anmeldung gibt es nicht."
+            "value" : "Beides öffnet ein Formular auf GitHub. Was du dort abschickst, ist öffentlich."
           }
         }
       }
@@ -1612,16 +1592,6 @@
         }
       }
     },
-    "Code only on request" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Code nur per Knopf"
-          }
-        }
-      }
-    },
     "Collapse" : {
       "localizations" : {
         "de" : {
@@ -1728,16 +1698,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kopiert"
-          }
-        }
-      }
-    },
-    "Copies the prompt for the selected ticket: `/ticket <ID>` if the repo has this command, otherwise a sentence with the file and the rules." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kopiert den Prompt für das gewählte Ticket: `/ticket <ID>`, wenn das Repo diesen Befehl hat, sonst einen Satz mit Datei und Regeln."
           }
         }
       }
@@ -1872,26 +1832,6 @@
         }
       }
     },
-    "Defines columns, colors, symbols and allowed transitions. Without a `folder` under `done`, finished tickets stay where they are." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Legt Spalten, Farben, Symbole und erlaubte Wechsel fest. Ohne `folder` bei `done` bleiben erledigte Tickets im Ordner."
-          }
-        }
-      }
-    },
-    "Describe what you are trying to do and what gets in the way." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Beschreibe, was du vorhast und was dir dabei im Weg steht."
-          }
-        }
-      }
-    },
     "Description" : {
       "localizations" : {
         "de" : {
@@ -1932,16 +1872,6 @@
         }
       }
     },
-    "Drag a card into the Trash column or right-click it and choose “Move to Trash”. The file moves to the `trash:` folder from `board.yml`." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zieh eine Karte in die Spalte Papierkorb oder wähle per Rechtsklick „In den Papierkorb“. Die Datei wandert in den `trash:`-Ordner aus `board.yml`."
-          }
-        }
-      }
-    },
     "Drag a card to another column. Bosun changes one line in the file, commits it and pushes in the background." : {
       "localizations" : {
         "de" : {
@@ -1958,16 +1888,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Diese Karte in eine andere Spalte ziehen"
-          }
-        }
-      }
-    },
-    "Edit" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bearbeiten"
           }
         }
       }
@@ -2062,16 +1982,6 @@
         }
       }
     },
-    "File" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ablage"
-          }
-        }
-      }
-    },
     "Files" : {
       "localizations" : {
         "de" : {
@@ -2101,16 +2011,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Projekte finden"
-          }
-        }
-      }
-    },
-    "Finished tickets and tickets in the trash." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Erledigte Tickets und Tickets im Papierkorb."
           }
         }
       }
@@ -2175,6 +2075,16 @@
         }
       }
     },
+    "Git and Claude" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Git und Claude"
+          }
+        }
+      }
+    },
     "Git is not installed on this Mac." : {
       "localizations" : {
         "de" : {
@@ -2211,16 +2121,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "GitHub und GitLab sind Marken ihrer Eigentümer. Bosun steht in keiner Verbindung zu GitHub, GitLab oder Anthropic."
-          }
-        }
-      }
-    },
-    "Handing Over to Claude" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Claude-Übergabe"
           }
         }
       }
@@ -2338,55 +2238,12 @@
         }
       }
     },
-    "IDs" : {
-      "shouldTranslate" : false
-    },
     "Idea" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Idee"
-          }
-        }
-      }
-    },
-    "If `board.yml` has no `trash:` entry, there is no trash. Bosun never deletes a file." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hat `board.yml` keinen `trash:`-Eintrag, gibt es keinen Papierkorb. Bosun löscht nie eine Datei."
-          }
-        }
-      }
-    },
-    "If a repo has no backlog yet, “File › Set Up Backlog…” creates the folder, `board.yml`, a README and commands for Claude Code." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hat ein Repo noch kein Backlog, legt „Ablage › Backlog einrichten …“ Ordner, `board.yml`, README und Befehle für Claude Code an."
-          }
-        }
-      }
-    },
-    "If code is coming along too, Bosun shows a notice with a button. Nothing is pulled until you click it." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kommt auch Code mit, zeigt Bosun einen Hinweis mit Knopf. Geholt wird erst, wenn du klickst."
-          }
-        }
-      }
-    },
-    "If only ticket files arrive from the remote, Bosun pulls them on its own. You can turn this off in the settings under “Sync”." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kommen vom Remote nur Ticket-Dateien, holt Bosun sie von selbst. Abschalten kannst du das in den Einstellungen unter „Abgleich“."
           }
         }
       }
@@ -2401,12 +2258,12 @@
         }
       }
     },
-    "If the `README.md` of the backlog shows a ticket as a Markdown code block with frontmatter, %@ uses its fields and sections." : {
+    "If your own commits are waiting too, Bosun pushes nothing until you do." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeigt die `README.md` des Backlogs ein Ticket als Markdown-Codeblock mit Frontmatter, übernimmt %@ dessen Felder und Abschnitte."
+            "value" : "Warten auch eigene Commits von dir, pusht Bosun nichts, bis du es tust."
           }
         }
       }
@@ -2437,16 +2294,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kurz, was fehlt oder stört"
-          }
-        }
-      }
-    },
-    "In the settings you choose folders in which Bosun looks for repos on its own. The repos it finds appear in the sidebar." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In den Einstellungen legst du Ordner fest, in denen Bosun selbst nach Repos sucht. Gefundene Repos erscheinen in der Seitenleiste."
           }
         }
       }
@@ -2557,16 +2404,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gebaut mit SwiftUI und Claude Code."
-          }
-        }
-      }
-    },
-    "Markdown with frontmatter (`id`, `title`, `status` …). Bosun only changes frontmatter lines, never the text below." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Markdown mit Frontmatter (`id`, `title`, `status` …). Bosun ändert nur Frontmatter-Zeilen, nie den Text darunter."
           }
         }
       }
@@ -2697,6 +2534,16 @@
         }
       }
     },
+    "New tickets follow the example ticket in the `README.md` of the backlog." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neue Tickets folgen dem Beispiel-Ticket in der `README.md` des Backlogs."
+          }
+        }
+      }
+    },
     "New Ticket…" : {
       "localizations" : {
         "de" : {
@@ -2723,6 +2570,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Newsletter-Formular lehnt gültige Adressen ab"
+          }
+        }
+      }
+    },
+    "No force, no reset, no stash, no branch switching." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein Force, kein Reset, kein Stash, kein Branch-Wechsel."
           }
         }
       }
@@ -2773,16 +2630,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kein Ordner gewählt"
-          }
-        }
-      }
-    },
-    "No force, no reset, no stash, no branch switching. Whatever Git cannot merge cleanly is left to you." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kein force, kein reset, kein stash, kein Branch-Wechsel. Was Git nicht sauber zusammenführen kann, bleibt dir überlassen."
           }
         }
       }
@@ -2893,16 +2740,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nicht erledigt und wartet auf kein offenes Ticket"
-          }
-        }
-      }
-    },
-    "Not handed over" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nicht übergeben"
           }
         }
       }
@@ -3027,16 +2864,6 @@
         }
       }
     },
-    "Only applies to Bosun on this Mac. The status values in the ticket files and board.yml stay the same." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gilt nur in Bosun auf diesem Mac. Die Status-Werte in den Ticket-Dateien und die board.yml bleiben unverändert."
-          }
-        }
-      }
-    },
     "Only ready" : {
       "localizations" : {
         "de" : {
@@ -3147,32 +2974,12 @@
         }
       }
     },
-    "Opens a form on GitHub with your Bosun and macOS version filled in. Nothing is sent until you submit it there." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Öffnet ein Formular auf GitHub, in dem deine Version von Bosun und macOS schon steht. Gesendet wird erst, wenn du es dort abschickst."
-          }
-        }
-      }
-    },
     "Opens Apple’s installer for the Command Line Tools, which include Git" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Öffnet Apples Installation der Command Line Tools, die Git enthalten"
-          }
-        }
-      }
-    },
-    "Opens a new Claude Code session in the repo with the prompt filled in. You send it yourself." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Öffnet eine neue Claude-Code-Session im Repo, der Prompt ist schon eingetragen. Abschicken tust du selbst."
           }
         }
       }
@@ -3537,26 +3344,6 @@
         }
       }
     },
-    "Right-click a found project in the sidebar to hide it. You get it back in the settings." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gefundene Projekte blendest du per Rechtsklick in der Seitenleiste aus. Zurück holst du sie in den Einstellungen."
-          }
-        }
-      }
-    },
-    "Right-click the card in the trash and choose “Put Back”." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Per Rechtsklick auf die Karte im Papierkorb, „Zurücklegen“."
-          }
-        }
-      }
-    },
     "Run `git fetch` once in the terminal inside the repo, then it works here too." : {
       "localizations" : {
         "de" : {
@@ -3593,16 +3380,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Suchen"
-          }
-        }
-      }
-    },
-    "Search depth" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suchtiefe"
           }
         }
       }
@@ -3830,16 +3607,6 @@
         }
       }
     },
-    "Signing in" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anmeldung"
-          }
-        }
-      }
-    },
     "Skip" : {
       "localizations" : {
         "de" : {
@@ -3859,36 +3626,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Slug fehlt"
-          }
-        }
-      }
-    },
-    "Something is broken" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Etwas funktioniert nicht"
-          }
-        }
-      }
-    },
-    "Something is missing" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Etwas fehlt dir"
-          }
-        }
-      }
-    },
-    "Sorting out" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aussortieren"
           }
         }
       }
@@ -4024,16 +3761,6 @@
     },
     "Targets" : {
       "shouldTranslate" : false
-    },
-    "Template for new tickets" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vorlage für neue Tickets"
-          }
-        }
-      }
     },
     "Ten example tickets to play with. Nothing in your repos changes." : {
       "localizations" : {
@@ -4395,6 +4122,16 @@
         }
       }
     },
+    "To see what Claude is working on, Bosun only reads when a session was last written to." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Um zu sehen, woran Claude arbeitet, liest Bosun nur, wann eine Session zuletzt geschrieben wurde."
+          }
+        }
+      }
+    },
     "Today" : {
       "localizations" : {
         "de" : {
@@ -4451,16 +4188,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zwei Werkzeuge haben dieselbe Nummer vergeben. Eine der Dateien umbenennen, auch die ID im Frontmatter."
-          }
-        }
-      }
-    },
-    "Under `~/.claude/projects/` Bosun only reads when a session was last written to. It installs nothing and stores nothing." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bosun liest unter `~/.claude/projects/` nur, wann eine Session zuletzt geschrieben wurde. Es installiert nichts und speichert nichts."
           }
         }
       }
@@ -4535,16 +4262,6 @@
         }
       }
     },
-    "View" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Darstellung"
-          }
-        }
-      }
-    },
     "Waiting for" : {
       "localizations" : {
         "de" : {
@@ -4585,46 +4302,6 @@
         }
       }
     },
-    "What Bosun never does" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Was Bosun nie tut"
-          }
-        }
-      }
-    },
-    "What Claude is working on" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Woran Claude arbeitet"
-          }
-        }
-      }
-    },
-    "What counts as a backlog" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Was als Backlog zählt"
-          }
-        }
-      }
-    },
-    "When someone else changes a status, an alert appears. When a ticket moves to review, you get a notification. You can turn both off in the settings." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ändert jemand anderes einen Status, erscheint ein Hinweis. Springt ein Ticket auf Review, kommt eine Mitteilung. Beides schaltest du in den Einstellungen ab."
-          }
-        }
-      }
-    },
     "Where are your projects?" : {
       "localizations" : {
         "de" : {
@@ -4655,42 +4332,12 @@
         }
       }
     },
-    "With %@ you pick a repo directly. Bosun finds the backlog folder inside it." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mit %@ wählst du ein Repo direkt. Den Backlog-Ordner darin findet Bosun selbst."
-          }
-        }
-      }
-    },
-    "With a prefix like `APP-64` or just a number like `003`. %@ continues the way the existing tickets do it." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mit Präfix wie `APP-64` oder nur als Nummer wie `003`. %@ zählt weiter, wie die vorhandenen Tickets es tun."
-          }
-        }
-      }
-    },
     "With the icon, Bosun keeps running when you close the window. Quit with %@." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mit Symbol läuft Bosun weiter, wenn du das Fenster schließt. Beenden mit %@."
-          }
-        }
-      }
-    },
-    "Without a trash" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ohne Papierkorb"
           }
         }
       }
@@ -4715,32 +4362,12 @@
         }
       }
     },
-    "You need a GitHub account. Issues are public, so leave out anything private from your tickets." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Du brauchst ein GitHub-Konto. Issues sind öffentlich, lass also alles Private aus deinen Tickets weg."
-          }
-        }
-      }
-    },
     "Your files stay the source" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Deine Dateien bleiben die Quelle"
-          }
-        }
-      }
-    },
-    "Your own changes" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eigene Änderungen"
           }
         }
       }
@@ -4754,19 +4381,6 @@
           }
         }
       }
-    },
-    "`backlog/` with tickets or a `board.yml`, otherwise `docs/backlog/`, otherwise `docs/tickets/` with a `board.yml`." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "`backlog/` mit Tickets oder `board.yml`, sonst `docs/backlog/`, sonst `docs/tickets/` mit `board.yml`."
-          }
-        }
-      }
-    },
-    "`board.yml`" : {
-      "shouldTranslate" : false
     },
     "`columns` is missing or empty." : {
       "localizations" : {

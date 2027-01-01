@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1
+
+- Report a problem or suggest an idea right from the Help page. The form on GitHub opens with your Bosun and macOS version filled in.
+
 ## 1.4
 
 The first public version.

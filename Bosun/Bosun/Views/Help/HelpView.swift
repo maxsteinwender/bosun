@@ -14,6 +14,7 @@ struct HelpView: View {
             trashSection
             claudeSection
             formatSection
+            feedbackSection
         }
         .formStyle(.grouped)
         // Like Settings: on the window background instead of its own.
@@ -168,6 +169,28 @@ struct HelpView: View {
                  "If a repo has no backlog yet, “File › Set Up Backlog…” creates the folder, `board.yml`, a README and commands for Claude Code.")
         } header: {
             Text("Backlog Format")
+        }
+    }
+
+    // MARK: Feedback
+
+    private var feedbackSection: some View {
+        Section {
+            item("ladybug", "Something is broken",
+                 "Opens a form on GitHub with your Bosun and macOS version filled in. Nothing is sent until you submit it there.")
+            item("lightbulb", "Something is missing",
+                 "Describe what you are trying to do and what gets in the way.")
+            HStack {
+                Link("Report a Problem", destination: AppInfo.reportProblemURL)
+                Spacer()
+                Link("Suggest an Idea", destination: AppInfo.suggestIdeaURL)
+            }
+            // Looks like the buttons in the other sections.
+            .buttonStyle(.bordered)
+        } header: {
+            Text("Feedback")
+        } footer: {
+            footer("You need a GitHub account. Issues are public, so leave out anything private from your tickets.")
         }
     }
 

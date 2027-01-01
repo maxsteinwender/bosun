@@ -52,3 +52,28 @@ struct SampleBacklogTests {
         #expect(try FileManager.default.contentsOfDirectory(atPath: backlog.path(percentEncoded: false)).count == 1)
     }
 }
+
+struct FeedbackLinkTests {
+    private static let templates = URL(filePath: #filePath)
+        .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: ".github/ISSUE_TEMPLATE")
+
+    private func query(_ url: URL) throws -> [String: String] {
+        let items = try #require(URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems)
+        return Dictionary(uniqueKeysWithValues: items.map { ($0.name, $0.value ?? "") })
+    }
+
+    @Test func problemOpensTheFormWithTheVersions() throws {
+        let values = try query(AppInfo.reportProblemURL)
+        let form = try String(contentsOf: Self.templates.appending(path: try #require(values["template"])), encoding: .utf8)
+        // GitHub fills in a field only if the name in the link is its id in the form.
+        #expect(form.contains("id: version"))
+        let version = try #require(values["version"])
+        #expect(version.hasPrefix("Bosun ") && version.contains("macOS ") && !version.contains("?"))
+    }
+
+    @Test func ideaOpensAnExistingForm() throws {
+        let template = try #require(try query(AppInfo.suggestIdeaURL)["template"])
+        #expect(FileManager.default.fileExists(atPath: Self.templates.appending(path: template).path))
+    }
+}

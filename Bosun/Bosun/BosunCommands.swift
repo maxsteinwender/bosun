@@ -94,7 +94,8 @@ struct BosunCommands: Commands {
             }
             Divider()
             Link("Bosun on GitHub", destination: AppInfo.repositoryURL)
-            Link("Report a Problem", destination: AppInfo.issuesURL)
+            Link("Report a Problem", destination: AppInfo.reportProblemURL)
+            Link("Suggest an Idea", destination: AppInfo.suggestIdeaURL)
         }
         CommandGroup(after: .toolbar) {
             Picker("Columns", selection: $columnStyle) {

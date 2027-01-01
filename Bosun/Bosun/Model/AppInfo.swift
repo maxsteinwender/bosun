@@ -6,7 +6,35 @@ nonisolated enum AppInfo {
     static let copyright = "© 2026 Max Steinwender"
     static let websiteURL = URL(string: "https://maxsteinwender.com")!
     static let repositoryURL = URL(string: "https://github.com/maxsteinwender/bosun")!
-    static let issuesURL = repositoryURL.appending(path: "issues")
+
+    /// Opens the form for a bug on GitHub with the versions filled in. Nothing is sent until the person submits it there.
+    static var reportProblemURL: URL {
+        issueFormURL(template: "bug.yml", fields: ["version": systemSummary])
+    }
+
+    static let suggestIdeaURL = issueFormURL(template: "idea.yml")
+
+    /// `fields` are the ids from the form in `.github/ISSUE_TEMPLATE/`.
+    private static func issueFormURL(template: String, fields: [String: String] = [:]) -> URL {
+        let values = ["template": template].merging(fields) { first, _ in first }
+        return repositoryURL.appending(path: "issues/new")
+            .appending(queryItems: values.sorted { $0.key < $1.key }.map { URLQueryItem(name: $0.key, value: $0.value) })
+    }
+
+    /// E.g. "Bosun 1.4 (6), macOS 26.2, Apple silicon".
+    static var systemSummary: String {
+        let info = Bundle.main.infoDictionary
+        let version = info?["CFBundleShortVersionString"] as? String ?? "?"
+        let build = info?["CFBundleVersion"] as? String ?? "?"
+        let system = ProcessInfo.processInfo.operatingSystemVersion
+        let patch = system.patchVersion > 0 ? ".\(system.patchVersion)" : ""
+        #if arch(arm64)
+        let chip = "Apple silicon"
+        #else
+        let chip = "Intel"
+        #endif
+        return "Bosun \(version) (\(build)), macOS \(system.majorVersion).\(system.minorVersion)\(patch), \(chip)"
+    }
 
     /// Third-party code in the app. The licenses require their text to be shipped with it.
     struct Acknowledgement: Identifiable, Sendable {

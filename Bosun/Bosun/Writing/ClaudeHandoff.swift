@@ -11,10 +11,17 @@ nonisolated enum ClaudeHandoff {
         FileManager.default.fileExists(atPath: repoRoot.appending(path: ".claude/commands/ticket.md").path(percentEncoded: false))
     }
 
-    /// `/ticket APP-44` if the command exists; otherwise a sentence naming the file and the rules.
+    /// Prompt for Claude Code: `/ticket APP-44` if the command exists, otherwise the one for any agent.
     static func prompt(for ticket: Ticket, repoRoot: URL, hasTicketCommand: Bool) -> String {
-        if hasTicketCommand { return "/ticket \(ticket.ticketID)" }
+        hasTicketCommand ? "/ticket \(ticket.ticketID)" : agentPrompt(for: ticket, repoRoot: repoRoot, hasTicketCommand: false)
+    }
+
+    /// Prompt for any agent, e.g. Codex, which doesn't know `/ticket`: names the file and where the steps or rules are.
+    static func agentPrompt(for ticket: Ticket, repoRoot: URL, hasTicketCommand: Bool) -> String {
         let relative = relativePath(of: ticket.fileURL, in: repoRoot)
+        if hasTicketCommand {
+            return String(localized: "Work on ticket \(ticket.ticketID) (\(relative)) following the steps in .claude/commands/ticket.md.")
+        }
         return String(localized: "Work on ticket \(ticket.ticketID) (\(relative)) following the rules in backlog/README.md.")
     }
 

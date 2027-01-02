@@ -1752,12 +1752,12 @@
         }
       }
     },
-    "Copy “%@” to paste into Claude (%@)" : {
+    "Copy “%@” to paste into your agent (%@)" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "„%@“ kopieren, zum Einfügen in Claude (%@)"
+            "value" : "„%@“ kopieren, zum Einfügen in deinen Agent (%@)"
           }
         }
       }
@@ -3653,12 +3653,12 @@
         }
       }
     },
-    "Start prompt for %@ copied. Paste it into Claude (⌘V)." : {
+    "Start prompt for %@ copied. Paste it into your agent (⌘V)." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start-Prompt für %@ kopiert: in Claude einfügen (⌘V)"
+            "value" : "Start-Prompt für %@ kopiert: in deinen Agent einfügen (⌘V)"
           }
         }
       }
@@ -4348,6 +4348,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bearbeite das Ticket %@ (%@) nach den Regeln in backlog/README.md."
+          }
+        }
+      }
+    },
+    "Work on ticket %@ (%@) following the steps in .claude/commands/ticket.md." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeite das Ticket %@ (%@) nach den Schritten in .claude/commands/ticket.md."
           }
         }
       }

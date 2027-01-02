@@ -20,7 +20,7 @@ struct TicketDetailView: View {
     var onRepair: (() -> Void)?
     /// Clicking a dependency selects that card. `nil`: rows are not clickable.
     var onSelectTicket: ((Ticket) -> Void)?
-    /// Start prompt for Claude, e.g. `/ticket APP-44`. `nil` hides the button, e.g. for done tickets.
+    /// Start prompt for any agent. `nil` hides the button, e.g. for done tickets.
     var startPrompt: String?
 
     enum Tab: String, CaseIterable, Identifiable {
@@ -97,7 +97,7 @@ struct TicketDetailView: View {
         .background(headerTint.opacity(0.14))
     }
 
-    /// Copies the start prompt for a running Claude session (copying beats opening a new session).
+    /// Copies the start prompt for a running agent session (copying beats opening a new session).
     private func copyPromptButton(_ prompt: String) -> some View {
         Button {
             Pasteboard.copy(prompt)
@@ -112,7 +112,7 @@ struct TicketDetailView: View {
                 .background(Color.accentFill, in: Capsule())
         }
         .buttonStyle(.plain)
-        .help("Copy “\(prompt)” to paste into Claude (\(BosunShortcut.copyStartPrompt.label))")
+        .help("Copy “\(prompt)” to paste into your agent (\(BosunShortcut.copyStartPrompt.label))")
         .task(id: didCopyPrompt) {
             guard didCopyPrompt else { return }
             try? await Task.sleep(for: .seconds(1.5))
@@ -464,7 +464,7 @@ struct DetailCard<Content: View>: View {
         TicketDetailView(
             ticket: ticket, schema: .standard,
             history: PreviewData.history.filter { ["APP-44", "APP-62"].contains($0.ticketID) },
-            onSetSeverity: { _ in }, onClose: {}, startPrompt: "/ticket APP-44"
+            onSetSeverity: { _ in }, onClose: {}, startPrompt: "Work on ticket APP-44 (backlog/APP-44-faq.md) following the rules in backlog/README.md."
         )
     }
     .padding(20)

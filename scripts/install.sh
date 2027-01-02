@@ -9,6 +9,8 @@ app_source="$build_dir/Build/Products/Release/Bosun.app"
 app_target="$HOME/Applications/Bosun.app"
 
 mkdir -p "$build_dir"
+# Xcode keeps files of older builds in the bundle, even when they are no longer part of the project.
+rm -rf "$app_source"
 echo "→ Building Bosun (release) …"
 if ! xcodebuild \
     -project "$repo/Bosun/Bosun.xcodeproj" \

@@ -167,7 +167,7 @@ struct SidebarAction: Equatable {
     static func == (lhs: Self, rhs: Self) -> Bool { true }
 }
 
-/// Hands the selected ticket to Claude: copy the start prompt (⇧⌘C) or open it in Claude Desktop (⇧⌘↩).
+/// Hands the selected ticket to an agent: copy the start prompt (⇧⌘C) or open it in Claude Desktop (⇧⌘↩).
 struct HandOffAction: Equatable {
     let action: () -> Void
 

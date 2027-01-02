@@ -36,7 +36,7 @@ No repo with tickets yet? Choose "Try the sample board" in the welcome window.
 **Working with agents and Git**
 
 - **Live.** When an agent or an editor changes a file, the board follows right away and tells you what moved.
-- **Handing over to Claude.** Copy the start prompt for a ticket or open it in Claude Desktop. Bosun shows which ticket Claude Code is working on.
+- **Handing over to an agent.** Copy the start prompt for a ticket into Claude Code, Codex or any other agent, or open it in Claude Desktop. Bosun shows which ticket Claude Code is working on.
 - **Ready for review.** You get a notification when a ticket moves to review. The menu bar icon lists them for all projects.
 - **In sync.** New tickets from the remote arrive on their own. If code is coming along too, Bosun asks first.
 - **History from Git.** Who moved what and when, across all projects: you in Bosun, Claude, or a commit by hand.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.3
+
+- The start prompt you copy from a ticket now works in any agent, such as Codex, not only in Claude.
+
 ## 1.4.2
 
 - Settings and Help are shorter and easier to scan. Explanations that nobody needs are gone.

@@ -12,6 +12,8 @@ struct ClaudeHandoffTests {
                         source: nil, blockedBy: [], body: "", fileURL: root.appending(path: "backlog/APP-44-faq.md"),
                         isInDoneFolder: false, fingerprint: ticket.fingerprint)
         #expect(ClaudeHandoff.prompt(for: ticket, repoRoot: root, hasTicketCommand: true) == "/ticket APP-44")
+        #expect(ClaudeHandoff.agentPrompt(for: ticket, repoRoot: root, hasTicketCommand: true)
+                == "Work on ticket APP-44 (backlog/APP-44-faq.md) following the steps in .claude/commands/ticket.md.")
         #expect(ClaudeHandoff.prompt(for: ticket, repoRoot: root, hasTicketCommand: false)
                 == "Work on ticket APP-44 (backlog/APP-44-faq.md) following the rules in backlog/README.md.")
     }

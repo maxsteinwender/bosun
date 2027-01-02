@@ -90,7 +90,7 @@ Bosun works on real repos, so it is careful with them:
 
 ## Privacy
 
-Bosun collects nothing. It talks to your own Git remote through the `git` on your Mac, and to GitHub to look for updates: when you click "Check for Updates…", and once a day if you allow it. To show what Claude is working on, it looks at when the session files in `~/.claude/projects/` were last written. You can turn that off in the settings.
+Bosun collects nothing. It talks to your own Git remote through the `git` on your Mac, and to GitHub to look for updates: when you click "Check for Updates…", and once a day if you allow it. To show what Claude is working on, it checks when the session files in `~/.claude/projects/` were last written and reads the end of the active ones to find the ticket number. This happens only on your Mac, and nothing from these files is stored or sent. You can turn it off in the settings.
 
 ## Build it yourself
 
